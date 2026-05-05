@@ -1,0 +1,70 @@
+﻿@{
+    ViewData["Title"] = "Главная";
+}
+
+<div class="text-center">
+    <h1>Выберите способ отображения списка овощей:</h1>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-primary text-white">
+                <h3>Способ 1</h3>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Список (ненумерованный)</h5>
+                <p class="card-text">Отображение овощей в виде простого маркированного списка.</p>
+                <ul class="text-muted">
+                    <li>Картофель</li>
+                    <li>Морковь</li>
+                    <li>Лук</li>
+                    <li>И другие...</li>
+                </ul>
+            </div>
+            <div class="card-footer">
+                <a asp-controller="Vegetables" asp-action="FirstViewMethod" class="btn btn-primary">Перейти →</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-success text-white">
+                <h3>Способ 2</h3>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Отсортированный список (таблица)</h5>
+                <p class="card-text">Отображение овощей в виде таблицы, отсортированных по алфавиту.</p>
+                <table class="table table-sm table-bordered">
+                    <tr><td>Капуста</td></tr>
+                    <tr><td>Картофель</td></tr>
+                    <tr><td>Лук</td></tr>
+                </table>
+            </div>
+            <div class="card-footer">
+                <a asp-controller="Vegetables" asp-action="SecondViewMethod" class="btn btn-success">Перейти →</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-info text-white">
+                <h3>Способ 3</h3>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Группировка по буквам</h5>
+                <p class="card-text">Отображение овощей, сгруппированных по первой букве названия.</p>
+                <div>
+                    <strong>К:</strong> Капуста, Картофель<br />
+                    <strong>М:</strong> Морковь<br />
+                    <strong>Л:</strong> Лук
+                </div>
+            </div>
+            <div class="card-footer">
+                <a asp-controller="Vegetables" asp-action="ThirdViewMethod" class="btn btn-info">Перейти →</a>
+            </div>
+        </div>
+    </div>
+</div>

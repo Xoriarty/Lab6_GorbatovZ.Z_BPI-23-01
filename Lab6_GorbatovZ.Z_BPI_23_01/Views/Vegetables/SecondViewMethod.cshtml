@@ -1,0 +1,23 @@
+﻿@model IEnumerable<WebApplication1.Models.Vegetable>
+
+@{
+    ViewData["Title"] = "Отсортированный список овощей";
+}
+
+<h2>Отсортированный список овощей (таблица)</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Название овоща</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>
